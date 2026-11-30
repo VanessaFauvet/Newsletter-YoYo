@@ -39,7 +39,3 @@ L'objectif était de réaliser une newsletter responsive à partir de maquettes 
 
 1. Cloner ou télécharger ce dépôt.
 2. Ouvrir le fichier `index.html` dans un navigateur web.
-
-## Démonstration
-
-[Consulter la newsletter Yo-Yo en ligne](https://vanessafauvet.github.io/Newsletter-YoYo/)
